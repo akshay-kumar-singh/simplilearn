@@ -14,7 +14,8 @@ export async function submitRSDV(prevState: any, formData: FormData) {
     // Create record in Airtable - match your Airtable field name exactly
     await rsdvTable.create([{ 
       fields: { 
-        Email: email  // Use 'Email' with capital E to match Airtable schema
+        // Email: email 
+        email: email 
       } 
     }])
 
