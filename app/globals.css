@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+/* Base reset */
+
+
+html,
+
+
+body {
+    height: 100%;
+
+  font-family: var(--font-satoshi);
+}
